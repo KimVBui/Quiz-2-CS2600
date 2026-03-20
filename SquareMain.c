@@ -41,7 +41,7 @@ int main(){
         if(magicSquare(newSquare, 3)){
             printf("This array is a magic square.\n");
             printf("Total Random Times: %d\n", totalTimes);
-            printf("{%d, %d, %d},\n{%d, %d, %d},\n{%d, %d, %d}", newSquare[0][0],newSquare[0][1],newSquare[0][2],newSquare[1][0],newSquare[1][1],newSquare[1][2],newSquare[2][0],newSquare[2][1],newSquare[2][2]);
+            printf("{%d, %d, %d}\n{%d, %d, %d}\n{%d, %d, %d}", newSquare[0][0],newSquare[0][1],newSquare[0][2],newSquare[1][0],newSquare[1][1],newSquare[1][2],newSquare[2][0],newSquare[2][1],newSquare[2][2]);
             return 0;
         }
     }
